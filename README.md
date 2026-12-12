@@ -1,4 +1,4 @@
-# PoE2 Camera Unlock Cheat
+# Path of Exile 2 Camera Unlock Cheat
 
 Download: soon
 
